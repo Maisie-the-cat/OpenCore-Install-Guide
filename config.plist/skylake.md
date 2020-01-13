@@ -1,7 +1,3 @@
----
-description: 'Last updated: January 13'
----
-
 # Skylake
 
 ## Skylake
